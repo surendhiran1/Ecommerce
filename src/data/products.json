@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Classic White T-Shirt",
+    "category": "Clothing",
+    "price": 19.99,
+    "description": "A comfortable and classic white t-shirt made from 100% cotton.",
+    "image": "/images/white-shirt.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Blue Denim Jeans",
+    "category": "Clothing",
+    "price": 49.99,
+    "description": "Stylish blue denim jeans with a slim fit and durable stitching.",
+    "image": "/images/denimpant.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Wireless Over-Ear Headphones",
+    "category": "Electronics",
+    "price": 99.99,
+    "description": "High quality wireless over-ear headphones with noise cancellation.",
+    "image": "/images/buds.webp"
+  },
+  {
+    "id": "4",
+    "name": "Smartwatch with Fitness Tracking",
+    "category": "Electronics",
+    "price": 199.99,
+    "description": "A sleek smartwatch featuring fitness tracking and notifications.",
+    "image": "/images/smartwatch.webp"
+  },
+  {
+    "id": "5",
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 29.99,
+    "description": "Genuine leather wallet with multiple card slots and coin pocket.",
+    "image": "/images/Wallet.jpg"
+  }
+]
